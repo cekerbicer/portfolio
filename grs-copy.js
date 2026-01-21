@@ -31,7 +31,7 @@ function headerShadow() {
 }
 
 var typingEffect = new Typed(".typedText", {
-  strings: ["Tasarımcıyım", "Organizatörüm", "Yazılımcıyım"],
+  strings: ["Designer","Organizer","Developer"],
   loop: true,
   typeSpeed: 100,
   backSpeed: 80,
